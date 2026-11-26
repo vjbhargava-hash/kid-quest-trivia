@@ -940,7 +940,233 @@ const BOLLY2_FINAL: FinalClue = {
 };
 
 
+const KQ5_ROUND1: Category[] = [
+  {
+    name: "Creature Features",
+    clues: [
+      { value: 100, clue: "A baby kangaroo is called by this name.", answer: "What is a joey?" },
+      { value: 200, clue: "Flying squirrels only glide, so this is the only mammal capable of true, sustained flight.", answer: "What is a bat?" },
+      { value: 300, clue: "A group of crows is known by this ominous-sounding collective noun.", answer: "What is a murder?" },
+      { value: 400, clue: "Fingerprints of this eucalyptus-eating Australian marsupial are so much like a human's that even microscopes struggle to tell them apart.", answer: "What is a koala?" },
+      { value: 500, clue: "A narwhal's long, spiral \"horn\" is actually one of these body parts.", answer: "What is a tooth (or a tusk)?" },
+    ],
+  },
+  {
+    name: "Snack Attack",
+    clues: [
+      { value: 100, clue: "Guacamole gets its creamy green color from mashing this fruit.", answer: "What is an avocado?" },
+      { value: 200, clue: "Sushi rolls are often wrapped in sheets of this dried seaweed.", answer: "What is nori?" },
+      { value: 300, clue: "Ketchup is made mostly from this red fruit that many people mistake for a vegetable.", answer: "What is a tomato?" },
+      { value: 400, clue: "Made from the dried threads of crocus flowers, this spice is usually called the most expensive in the world by weight.", answer: "What is saffron?" },
+      { value: 500, clue: "Real vanilla flavoring comes from the seed pods of a kind of this flower family.", answer: "What is an orchid?" },
+    ],
+  },
+  {
+    name: "Game Day",
+    clues: [
+      { value: 100, clue: "In soccer, this is the only player on the field who is allowed to use their hands during normal play.", answer: "Who is the goalkeeper (or goalie)?" },
+      { value: 200, clue: "In tennis, a score of zero is called by this four-letter word.", answer: "What is love?" },
+      { value: 300, clue: "Foil, épée, and sabre are the three weapons used in this Olympic sport.", answer: "What is fencing?" },
+      { value: 400, clue: "The trophy awarded to the Super Bowl champion is named for this legendary Green Bay Packers coach.", answer: "Who is Vince Lombardi?" },
+      { value: 500, clue: "This Norwegian skater gave his name to a figure skating jump he first performed in 1882, and it is still called the Axel.", answer: "Who is Axel Paulsen?" },
+    ],
+  },
+  {
+    name: "Code & Computers",
+    clues: [
+      { value: 100, clue: "On most computers, pressing the Ctrl key and the C key together does this to selected text.", answer: "What is copy?" },
+      { value: 200, clue: "The \"www\" at the start of many web addresses stands for these three words.", answer: "What is World Wide Web?" },
+      { value: 300, clue: "Computers store information in binary code, which uses only these two digits.", answer: "What are 0 and 1 (or zero and one)?" },
+      { value: 400, clue: "Often called the first computer programmer, this 19th-century English mathematician wrote a program for Charles Babbage's Analytical Engine.", answer: "Who is Ada Lovelace?" },
+      { value: 500, clue: "The Python programming language was named after this British comedy group, not after the snake.", answer: "What is Monty Python (or Monty Python's Flying Circus)?" },
+    ],
+  },
+  {
+    name: "Rock Solid",
+    clues: [
+      { value: 100, clue: "This sparkling gemstone, made of carbon, is the hardest natural substance on Earth.", answer: "What is a diamond?" },
+      { value: 200, clue: "Rock formed when layers of sand, mud, and shells are pressed together over millions of years is called this type.", answer: "What is sedimentary rock (or sedimentary)?" },
+      { value: 300, clue: "The Mohs scale ranks minerals from 1 to 10 by this property.", answer: "What is hardness?" },
+      { value: 400, clue: "This mineral, the softest on the Mohs scale, is ground up to make talcum powder.", answer: "What is talc?" },
+      { value: 500, clue: "Black, glassy rock formed when lava cools very quickly is called this.", answer: "What is obsidian?" },
+    ],
+  },
+];
+
+const KQ5_ROUND2: Category[] = [
+  {
+    name: "Time Machine",
+    clues: [
+      { value: 200, clue: "Egypt's pyramids were built as tombs for rulers known by this title.", answer: "What are pharaohs?" },
+      { value: 400, clue: "In 1666, a fire that began in a bakery on Pudding Lane destroyed much of this European capital.", answer: "What is London?" },
+      { value: 600, clue: "This 13th-century Mongol leader founded what became the largest contiguous land empire in history.", answer: "Who is Genghis Khan (or Chinggis Khan)?" },
+      { value: 800, clue: "Signed at Runnymede in 1215, the Magna Carta limited the power of this English king.", answer: "Who is King John?" },
+      { value: 1000, clue: "In 1453, this Ottoman sultan captured Constantinople and ended the Byzantine Empire.", answer: "Who is Mehmed II (or Mehmed the Conqueror, Mehmet II)?" },
+    ],
+  },
+  {
+    name: "Language Lab",
+    clues: [
+      { value: 200, clue: "\"Gracias\" is how you say \"thank you\" in this language.", answer: "What is Spanish?" },
+      { value: 400, clue: "Japanese writing mixes hiragana, katakana, and these characters borrowed from Chinese.", answer: "What is kanji?" },
+      { value: 600, clue: "The language with the most native speakers in the world is this form of Chinese.", answer: "What is Mandarin (or Mandarin Chinese)?" },
+      { value: 800, clue: "Swahili is widely spoken in Kenya, Tanzania, and other countries in this region of Africa.", answer: "What is East Africa?" },
+      { value: 1000, clue: "At age 15, this Frenchman, blind since childhood, developed the six-dot reading system still used by blind readers worldwide.", answer: "Who is Louis Braille?" },
+    ],
+  },
+  {
+    name: "Five Senses",
+    clues: [
+      { value: 200, clue: "Most of your taste buds are found on this body part.", answer: "What is the tongue?" },
+      { value: 400, clue: "The colored ring around the pupil of your eye is called this.", answer: "What is the iris?" },
+      { value: 600, clue: "Latin for \"stirrup,\" this word names the tiny ear bone that is the smallest bone in the human body.", answer: "What is the stapes?" },
+      { value: 800, clue: "Light is detected at the back of the eye by this layer of light-sensitive cells.", answer: "What is the retina?" },
+      { value: 1000, clue: "These three fluid-filled loops in the inner ear help your body sense balance.", answer: "What are the semicircular canals?" },
+    ],
+  },
+  {
+    name: "Fantasy Worlds",
+    clues: [
+      { value: 200, clue: "In Harry Potter, Harry, Ron, and Hermione belong to this Hogwarts house, whose mascot is a lion.", answer: "What is Gryffindor?" },
+      { value: 400, clue: "In Peter Pan, this tiny fairy is Peter's loyal friend who talks by tinkling like a bell.", answer: "Who is Tinker Bell?" },
+      { value: 600, clue: "In J.R.R. Tolkien's The Hobbit, this fire-breathing dragon guards the treasure of the Lonely Mountain.", answer: "Who is Smaug?" },
+      { value: 800, clue: "In Roald Dahl's story, the letters B-F-G stand for these three words.", answer: "What is Big Friendly Giant?" },
+      { value: 1000, clue: "In The Lord of the Rings, this creature, once named Sméagol, calls the One Ring \"my precious.\"", answer: "Who is Gollum (or Sméagol)?" },
+    ],
+  },
+  {
+    name: "Rocket Science",
+    clues: [
+      { value: 200, clue: "This planet is famous for the bright, icy rings circling it.", answer: "What is Saturn?" },
+      { value: 400, clue: "In 1957, this Soviet space dog became the first animal to orbit Earth.", answer: "Who is Laika?" },
+      { value: 600, clue: "Launched in 1990, this space telescope orbits Earth and has taken famous deep-space photographs.", answer: "What is the Hubble Space Telescope (or Hubble)?" },
+      { value: 800, clue: "NASA's Perseverance rover carried a small helicopter to Mars named this.", answer: "What is Ingenuity?" },
+      { value: 1000, clue: "In 1983, this astronaut became the first American woman in space, flying aboard the Space Shuttle Challenger.", answer: "Who is Sally Ride?" },
+    ],
+  },
+];
+
+const KQ5_FINAL: FinalClue = {
+  category: "River Giants",
+  clue: "Carrying more water than any other river on Earth, this South American river flows east into the Atlantic Ocean.",
+  answer: "What is the Amazon (or the Amazon River)?",
+};
+
+const CAPS1_ROUND1: Category[] = [
+  {
+    name: "State Capitals",
+    clues: [
+      { value: 100, clue: "Known for its live music scene, this city is the capital of Texas.", answer: "What is Austin?" },
+      { value: 200, clue: "Not Los Angeles or San Francisco, this city is the capital of California.", answer: "What is Sacramento?" },
+      { value: 300, clue: "Not Miami, this city is the capital of Florida.", answer: "What is Tallahassee?" },
+      { value: 400, clue: "Not Philadelphia or Pittsburgh, this city is the capital of Pennsylvania.", answer: "What is Harrisburg?" },
+      { value: 500, clue: "This capital of Alaska can be reached only by plane or boat, because no road connects it to the rest of North America's road network.", answer: "What is Juneau?" },
+    ],
+  },
+  {
+    name: "World Capitals",
+    clues: [
+      { value: 100, clue: "This city on the Seine River is the capital of France.", answer: "What is Paris?" },
+      { value: 200, clue: "This ancient city, once the center of the Roman Empire, is the capital of Italy.", answer: "What is Rome?" },
+      { value: 300, clue: "Near the pyramids of Giza, this huge city on the Nile is the capital of Egypt.", answer: "What is Cairo?" },
+      { value: 400, clue: "Not Rio de Janeiro or São Paulo, this planned city, inaugurated in 1960, is the capital of Brazil.", answer: "What is Brasília (or Brasilia)?" },
+      { value: 500, clue: "Not Istanbul, this city has been the capital of Turkey since 1923.", answer: "What is Ankara?" },
+    ],
+  },
+  {
+    name: "Mental Math",
+    clues: [
+      { value: 100, clue: "In your head: what is 7 + 8?", answer: "What is 15?" },
+      { value: 200, clue: "In your head: what is 9 times 6?", answer: "What is 54?" },
+      { value: 300, clue: "In your head: what is 135 divided by 5?", answer: "What is 27?" },
+      { value: 400, clue: "In your head: what is 25 percent of 120?", answer: "What is 30?" },
+      { value: 500, clue: "In your head: what is 17 times 6?", answer: "What is 102?" },
+    ],
+  },
+  {
+    name: "Shapes & Geometry",
+    clues: [
+      { value: 100, clue: "The Pentagon, the U.S. military headquarters, is named for a shape with this many sides.", answer: "What is five?" },
+      { value: 200, clue: "This shape has four equal sides and four right angles.", answer: "What is a square?" },
+      { value: 300, clue: "The distance around the outside of a shape is called this.", answer: "What is the perimeter?" },
+      { value: 400, clue: "The three angles inside any triangle always add up to this many degrees.", answer: "What is 180?" },
+      { value: 500, clue: "A triangle has a base of 14 and a height of 5. Its area is this number.", answer: "What is 35?" },
+    ],
+  },
+  {
+    name: "Number Puzzles",
+    clues: [
+      { value: 100, clue: "I'm thinking of a number. If you add 9 to it, you get 31. What is my number?", answer: "What is 22?" },
+      { value: 200, clue: "This is the next prime number after 13.", answer: "What is 17?" },
+      { value: 300, clue: "If you add up every whole number from 1 through 10, you get this total.", answer: "What is 55?" },
+      { value: 400, clue: "Start with 1 and keep doubling it. After seven doublings, you reach this number.", answer: "What is 128?" },
+      { value: 500, clue: "This is the smallest number that can be divided evenly by 2, 3, 4, and 5.", answer: "What is 60?" },
+    ],
+  },
+];
+
+const CAPS1_ROUND2: Category[] = [
+  {
+    name: "More State Capitals",
+    clues: [
+      { value: 200, clue: "Not New York City, this city is the capital of New York State.", answer: "What is Albany?" },
+      { value: 400, clue: "Not Chicago, this city is the capital of Illinois.", answer: "What is Springfield?" },
+      { value: 600, clue: "Not Las Vegas, this city named for frontiersman Kit Carson is the capital of Nevada.", answer: "What is Carson City?" },
+      { value: 800, clue: "This capital of Vermont is the least populous state capital in the United States.", answer: "What is Montpelier?" },
+      { value: 1000, clue: "Pronounced \"peer,\" this city is the capital of South Dakota.", answer: "What is Pierre?" },
+    ],
+  },
+  {
+    name: "Europe & Asia Capitals",
+    clues: [
+      { value: 200, clue: "Home of the Prado Museum, this city is the capital of Spain.", answer: "What is Madrid?" },
+      { value: 400, clue: "This bustling city on the Chao Phraya River is the capital of Thailand.", answer: "What is Bangkok (or Krung Thep)?" },
+      { value: 600, clue: "This city on the Vistula River is the capital of Poland.", answer: "What is Warsaw (or Warszawa)?" },
+      { value: 800, clue: "Once named Thang Long, meaning \"ascending dragon,\" this city is the capital of Vietnam.", answer: "What is Hanoi (or Ha Noi)?" },
+      { value: 1000, clue: "The world's coldest national capital, this city is the capital of Mongolia.", answer: "What is Ulaanbaatar (or Ulan Bator, Ulaan Baatar)?" },
+    ],
+  },
+  {
+    name: "Fractions & Decimals",
+    clues: [
+      { value: 200, clue: "Add these fractions: what is 1/2 plus 1/4?", answer: "What is 3/4 (or 0.75)?" },
+      { value: 400, clue: "Multiply these decimals: what is 0.5 times 0.4?", answer: "What is 0.2 (or 1/5)?" },
+      { value: 600, clue: "Written as a decimal, 3/5 equals this number.", answer: "What is 0.6?" },
+      { value: 800, clue: "Find the amount: what is three-quarters of 52?", answer: "What is 39?" },
+      { value: 1000, clue: "Subtract these fractions: what is 5/6 minus 1/4?", answer: "What is 7/12?" },
+    ],
+  },
+  {
+    name: "Word Problems",
+    clues: [
+      { value: 200, clue: "Maya has 40 stickers and gives 17 of them to a friend. How many stickers does she have left?", answer: "What is 23?" },
+      { value: 400, clue: "A baker bakes 5 trays with 12 cookies on each tray and sells 41 cookies. How many cookies are left?", answer: "What is 19?" },
+      { value: 600, clue: "A train leaves at 2:15 p.m. and the trip takes 2 hours and 50 minutes. At what time does it arrive?", answer: "What is 5:05 p.m.?" },
+      { value: 800, clue: "Movie tickets cost $12 for adults and $8 for kids. How much do 2 adult tickets and 3 kid tickets cost altogether?", answer: "What is $48?" },
+      { value: 1000, clue: "A garden is 11 meters long and 7 meters wide. Fencing costs $3 per meter. How much does it cost to fence all four sides?", answer: "What is $108?" },
+    ],
+  },
+  {
+    name: "Patterns & Sequences",
+    clues: [
+      { value: 200, clue: "What number comes next? 5, 10, 15, 20, ...", answer: "What is 25?" },
+      { value: 400, clue: "What number comes next? 3, 6, 12, 24, 48, ...", answer: "What is 96?" },
+      { value: 600, clue: "What number comes next? 1, 4, 9, 16, 25, ...", answer: "What is 36?" },
+      { value: 800, clue: "What number comes next? 1, 1, 2, 3, 5, 8, 13, ...", answer: "What is 21?" },
+      { value: 1000, clue: "What number comes next? 2, 6, 12, 20, 30, ...", answer: "What is 42?" },
+    ],
+  },
+];
+
+const CAPS1_FINAL: FinalClue = {
+  category: "Not the Biggest City",
+  clue: "Not Lagos, its largest city, this planned city became the capital of Nigeria in 1991.",
+  answer: "What is Abuja?",
+};
+
 const GAME_SETS: GameSet[] = [
+  { id: "kq5", title: "Jeopardy Trivia #5", ageRange: "ages 8–15", round1: KQ5_ROUND1, round2: KQ5_ROUND2, final: KQ5_FINAL },
+  { id: "caps1", title: "Capitals & Math Challenge", ageRange: "ages 8–15", round1: CAPS1_ROUND1, round2: CAPS1_ROUND2, final: CAPS1_FINAL },
   { id: "bolly2", title: "Bollywood Blockbuster Night: The Modern Era", ageRange: "adults", round1: BOLLY2_ROUND1, round2: BOLLY2_ROUND2, final: BOLLY2_FINAL },
   { id: "bolly1", title: "Bollywood Blockbuster Night", ageRange: "adults", round1: BOLLY1_ROUND1, round2: BOLLY1_ROUND2, final: BOLLY1_FINAL },
   { id: "kq3", title: "Jeopardy Trivia #3", ageRange: "ages 8–15", round1: KQ3_ROUND1, round2: KQ3_ROUND2, final: KQ3_FINAL },
